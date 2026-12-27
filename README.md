@@ -1,6 +1,6 @@
 # MazeLab Ultimate
 
-C++17 数据结构课程设计 · 第六阶段整合与验收
+C++17 数据结构课程设计
 
 [十二项验收对照与演示步骤](docs/acceptance.md)
 
